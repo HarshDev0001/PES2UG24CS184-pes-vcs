@@ -52,7 +52,7 @@ make test_objects
 ### 📸 Screenshot 1A — All tests passing
 
 
-![1A Output](screenshots/1A.png)
+![1A Output](screenshots/1A.jpeg)
 
 
 ---
@@ -64,7 +64,7 @@ find .pes/objects -type f
 ```
 
 
-![1B Output](screenshots/1B.png)
+![1B Output](screenshots/1B.jpeg)
 
 
 ---
@@ -89,7 +89,7 @@ make test_tree
 ### 📸 Screenshot 2A — Tree tests passing
 
 
-![2A Output](screenshots/2A.png)
+![2A Output](screenshots/2A.jpeg)
 
 
 ---
@@ -101,7 +101,7 @@ xxd "$(find .pes/objects -type f | head -1)" | head -20
 ```
 
 
-![2B Output](screenshots/2B.png)
+![2B Output](screenshots/2B.jpeg)
 
 
 ---
@@ -133,7 +133,7 @@ echo "hello" > file1.txt
 ### 📸 Screenshot 3A — init → add → status
 
 
-![3A Output](screenshots/3A.png)
+![3A Output](screenshots/3A.jpeg)
 
 
 ---
@@ -145,7 +145,7 @@ cat .pes/index
 ```
 
 
-![3B Output](screenshots/3B.png)
+![3B Output](screenshots/3B.jpeg)
 
 
 ---
@@ -188,7 +188,7 @@ echo "again" >> file1.txt
 ```
 
 
-![4A Output](screenshots/4A.png)
+![4A Output](screenshots/4A.jpeg)
 
 
 ---
@@ -200,7 +200,7 @@ find .pes -type f | sort
 ```
 
 
-![4B Output](screenshots/4B.png)
+![4B Output](screenshots/4B.jpeg)
 
 
 ---
@@ -213,7 +213,7 @@ cat .pes/HEAD
 ```
 
 
-![4C Output](screenshots/4C.png)
+![4C Output](screenshots/4C.jpeg)
 
 
 ---
@@ -231,7 +231,7 @@ make test-integration
 ### 📸 Final Screenshot — Integration success
 
 
-![test Output](screenshots/test.png)
+![test Output](screenshots/test.jpeg)
 
 
 ## Q5.1 — Checkout Implementation
